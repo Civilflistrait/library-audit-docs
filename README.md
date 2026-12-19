@@ -15,7 +15,7 @@
 Run this from your project to install the skill for Codex. The Skills CLI requires Node.js 22.20 or newer. Add `-g` to install across projects.
 
 ```sh
-npx skills add Civilflistrait/library-docs-audit --skill library-docs-audit -a codex
+npx skills add Civilflistrait/library-audit-docs --skill library-docs-audit -a codex
 ```
 
 <details>
